@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmergencyServices.Api", "EmergencyServices.Api\EmergencyServices.Api.csproj", "{F7A12506-B12B-4404-85CC-ECCB832EFDD2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmergencyService.Application", "EmergencyService.Application\EmergencyService.Application.csproj", "{A30DCFD2-36DB-4F10-A6E6-87A77FACC16F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmergencyServices.Domain", "EmergencyServices.Domain\EmergencyServices.Domain.csproj", "{C9422446-6962-4061-A596-18C4469B1E05}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmergencyServices.Infrastructure", "EmergencyServices.Infrastructure\EmergencyServices.Infrastructure.csproj", "{7F9C4045-4C50-4AC3-BA94-B348EDA9065B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Controller", "Controller", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		EmergencyController.cs = EmergencyController.cs
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmergencyServices.web", "EmergencyServices.web\EmergencyServices.web.csproj", "{BF83FBF3-8A5B-4C4A-8C3C-2B2D93E7D386}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F7A12506-B12B-4404-85CC-ECCB832EFDD2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7A12506-B12B-4404-85CC-ECCB832EFDD2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7A12506-B12B-4404-85CC-ECCB832EFDD2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7A12506-B12B-4404-85CC-ECCB832EFDD2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A30DCFD2-36DB-4F10-A6E6-87A77FACC16F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A30DCFD2-36DB-4F10-A6E6-87A77FACC16F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A30DCFD2-36DB-4F10-A6E6-87A77FACC16F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A30DCFD2-36DB-4F10-A6E6-87A77FACC16F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9422446-6962-4061-A596-18C4469B1E05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9422446-6962-4061-A596-18C4469B1E05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9422446-6962-4061-A596-18C4469B1E05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9422446-6962-4061-A596-18C4469B1E05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F9C4045-4C50-4AC3-BA94-B348EDA9065B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F9C4045-4C50-4AC3-BA94-B348EDA9065B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F9C4045-4C50-4AC3-BA94-B348EDA9065B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F9C4045-4C50-4AC3-BA94-B348EDA9065B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF83FBF3-8A5B-4C4A-8C3C-2B2D93E7D386}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF83FBF3-8A5B-4C4A-8C3C-2B2D93E7D386}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF83FBF3-8A5B-4C4A-8C3C-2B2D93E7D386}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF83FBF3-8A5B-4C4A-8C3C-2B2D93E7D386}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{BF83FBF3-8A5B-4C4A-8C3C-2B2D93E7D386} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E50ADFD1-D7C9-4736-8B62-4CB941DFBF0C}
+	EndGlobalSection
+EndGlobal

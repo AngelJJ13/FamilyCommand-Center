@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "EmergencyServices.Api\\EmergencyServices.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "EmergencyServices.web\\EmergencyServices.web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
